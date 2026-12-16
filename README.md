@@ -18,7 +18,6 @@ My [camera support assistant](https://github.com/mohammmedzaiyan156-alt/agentic-
 
 An attendance camera manufacturer needed to shorten queues at shift changes. I consulted technical specialists and wrote a proposal to reduce recognition time from about three seconds to under 200 milliseconds and support 2,000 employees. Those figures are pilot targets. I also helped the owner and developers agree on a profit-sharing model.
 
-## More projects
+## Web development
 
-- [Employee Directory](https://github.com/mohammmedzaiyan156-alt/Employee-Directory) — Web interfaces for administrators, employees and users.
-- [HTML Portfolio](https://github.com/mohammmedzaiyan156-alt/Html-portfolio) — My early web development work.
+[HTML portfolio](https://github.com/mohammmedzaiyan156-alt/Html-portfolio) · Two early projects exploring page structure, navigation and image previews.
